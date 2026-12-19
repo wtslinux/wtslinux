@@ -22,10 +22,10 @@
 
 <br>
 
-<img src="./assets/latest.svg" alt="Latest write-ups: the first write-up is coming soon" width="100%">
+<img src="./assets/solving.svg" alt="Animated code editor and terminal: a fix script is written line by line, saved, and run until the problem is solved" width="100%">
 
 <!--
-  TEMPLATE: copy this block for each solved problem and place it under the "latest" card.
+  TEMPLATE: copy this block for each solved problem and place it under the animation above.
 
 <details>
 <summary><b>Short problem title</b></summary>
